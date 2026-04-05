@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+backend/.venv/
+backend/careai.db
+.env
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model artifacts (don't commit heavy model files)
+backend/Models/*.sav
+backend/Models/*.joblib
+
+# Editor
+.vscode/
+
+# Logs
+*.log
+backend/careai.db*

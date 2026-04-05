@@ -1,0 +1,44 @@
+{
+  "diabetes_mellitus": {
+    "dataset": "Pima Indians Diabetes Database (UCI; mirror: jbrownlee/Datasets)",
+    "target": "Onset of diabetes within 5 years (binary)",
+    "metrics": {
+      "accuracy": 0.8227848101265823,
+      "precision": 0.7142857142857143,
+      "recall": 0.7692307692307693,
+      "roc_auc": 0.8759071117561683
+    }
+  },
+  "heart_disease": {
+    "dataset": "Heart Disease \u2014 Cleveland (UCI)",
+    "target": "Angiographic heart disease (binary: any of 1\u20134)",
+    "metrics": {
+      "accuracy": 0.8666666666666667,
+      "precision": 0.8846153846153846,
+      "recall": 0.8214285714285714,
+      "roc_auc": 0.9453125
+    }
+  },
+  "hypertension": {
+    "dataset": "SAheart \u2014 ElemStatLearn / Stanford (South African CHD cohort)",
+    "target": "Coronary heart disease (chd); includes systolic BP and lipids",
+    "note": "UI label \u2018Hypertension\u2019 reflects BP-related cardiovascular screening; model trained on CHD outcome.",
+    "metrics": {
+      "accuracy": 0.6774193548387096,
+      "precision": 0.5294117647058824,
+      "recall": 0.5625,
+      "roc_auc": 0.7320696721311475
+    }
+  },
+  "anemia": {
+    "dataset": "Semi-synthetic CBC (WHO Hb thresholds + noise)",
+    "target": "Proxy anemia label (educational; not real patients)",
+    "note": "Replace with licensed CBC data for research use.",
+    "metrics": {
+      "accuracy": 0.9277777777777778,
+      "precision": 0.9452054794520548,
+      "recall": 0.8846153846153846,
+      "roc_auc": 0.9909502262443438
+    }
+  }
+}
